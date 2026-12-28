@@ -3,7 +3,7 @@
   "id": "public-sector-cybersecurity-and-government-records-2026-12-28",
   "title": "Public-sector cyber incidents, government record continuity and UI modernization — December 28, 2026",
   "reviewedOn": "2026-12-28",
-  "version": "1.0-public",
+  "version": "1.1-public",
   "publisher": "Notary Geek / GoodWare LLC / Greg Lirette",
   "classification": "public-source-synthesis",
   "notLegalAdvice": true,
@@ -107,7 +107,7 @@
       "id": "DOL-UIPL",
       "title": "DOL UIPL 07-23, ARPA grant opportunity for UI IT modernization",
       "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2007-23/UIPL%2007-23.pdf",
-      "published": "2023",
+      "published": "2023-05-26",
       "checkedOn": "2026-12-28",
       "locator": "§3(a), §4(c)(i)–(iii), Attachment I",
       "acquisition": "Official PDF extracted text reviewed.",
@@ -132,6 +132,36 @@
       "locator": "Announcement body; amount and stated scope",
       "acquisition": "Official agency page text reviewed; exact publication date not printed in retrieved text.",
       "sourceType": "official-public-record"
+    },
+    {
+      "id": "DOL-UIPL10",
+      "title": "DOL UIPL 10-23, cancellation of ARPA-related guidance",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2010-23/CTS%2050267-UIPL%20ARPA%20Rescission%20-%20SIGNED_DATED_NUMBERED%207.13.23.pdf",
+      "published": "2023-07-13",
+      "checkedOn": "2026-12-28",
+      "locator": "§§3–4 and references; pp. 1–3",
+      "acquisition": "Official PDF extracted text reviewed.",
+      "sourceType": "official-grant-guidance"
+    },
+    {
+      "id": "DOL-UIPL11",
+      "title": "DOL UIPL 11-23, ARPA grant opportunities and national identity verification offering",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2011-23/UIPL%2011-23%20%28Accessible%20PDF%29.pdf",
+      "published": "2023-07-13",
+      "checkedOn": "2026-12-28",
+      "locator": "§3(a), §4(c) and §4(d)(i)–(iv), pp. 26–28 for modernization; Attachment VI",
+      "acquisition": "Official accessible PDF extracted text reviewed; exact date corroborated by DOL guidance index and cancellation reference.",
+      "sourceType": "official-grant-guidance"
+    },
+    {
+      "id": "WY-DWS-NOTICE",
+      "title": "Wyoming Department of Workforce Services contact page — temporary website outages",
+      "url": "https://dws.wyo.gov/contact-us/",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Page-top outage notice",
+      "acquisition": "Public official page extraction reviewed on check date; no direct functional transaction test.",
+      "sourceType": "official-public-service-notice"
     }
   ],
   "findings": [
@@ -186,6 +216,16 @@
       "status": "supported-by-cited-public-record"
     },
     {
+      "id": "WY06",
+      "scope": "Agency-specific status communication",
+      "claim": "On the December 28 check, the Wyoming Department of Workforce Services contact page displayed a warning identifying outages affecting the Work Opportunity Tax Credit service, Wyoming Relay, WY Quality Counts program applications, and Labor Standards wage claims.",
+      "sourceIds": [
+        "WY-DWS-NOTICE"
+      ],
+      "boundary": "This is an agency-specific visible notice, not a live functional test, proof about WyoBiz or unemployment-claims availability, or evidence about the department's DNS or resilience architecture.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
       "id": "MD01",
       "scope": "Maryland comparison",
       "claim": "Maryland's December 11 order assigns emergency coordination to the Department of Emergency Management and technical leadership to the Department of Information Technology; it calls the Maryland National Guard into state service. Its December 18 announcement describes an alternate process for continuing claimant certifications while the main unemployment system remained offline and distinguishes pending new claims.",
@@ -230,12 +270,14 @@
     },
     {
       "id": "UI03",
-      "scope": "Federal grant design",
-      "claim": "UIPL 07-23 announced $600 million for state UI IT modernization activities (up to $11.25 million per eligible state) and a separate $53 million for participation in department-sponsored activities (up to $1 million per eligible state). It favors incremental modular changes and encourages, but does not require, reusable open-source artifacts. Drawdown depends on approved project or participation submissions; outcome reporting is required for modernization.",
+      "scope": "Federal grant design and cancellation chronology",
+      "claim": "UIPL 07-23, issued May 26, 2023, originally announced $600 million for state UI IT modernization and $53 million for department-sponsored participation. The Fiscal Responsibility Act rescinded $1 billion in unobligated ARPA funds. UIPL 10-23 canceled 07-23 on July 13. The replacement UIPL 11-23 §4(d) offered approximately $200 million of state UI IT modernization funding, up to $11.25 million per eligible state subject to available funds and timely complete applications. The categories include cloud migration, modular/API approaches and measurable customer experience. A full project plan is required before drawdown, and recipients must report outcome metrics.",
       "sourceIds": [
-        "DOL-UIPL"
+        "DOL-UIPL",
+        "DOL-UIPL10",
+        "DOL-UIPL11"
       ],
-      "boundary": "These are program funding opportunities and limits, not proof of actual state awards, drawdowns, delivered software or savings. The two components are distinct.",
+      "boundary": "The original $600 million and $53 million were canceled opportunities, not currently available funds or awards additive to the replacement. The revised $200 million is a program opportunity, not actual Wyoming awards, drawdowns, delivered software or savings.",
       "status": "supported-by-cited-public-record"
     },
     {

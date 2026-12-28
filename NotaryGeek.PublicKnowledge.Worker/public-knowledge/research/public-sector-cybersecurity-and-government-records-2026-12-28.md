@@ -36,6 +36,12 @@ The December 21 alternative filing notice and rule packet address the Wyoming Ad
 
 Sources: [WY-RULE](#wy-rule). **Boundary:** This is administrative rulemaking, not blanket alternative online business registration, good-standing verification, apostille processing, or a waiver of filing requirements.
 
+### WY06 — Agency-specific status communication
+
+On the December 28 check, the Wyoming Department of Workforce Services contact page displayed a warning identifying outages affecting the Work Opportunity Tax Credit service, Wyoming Relay, WY Quality Counts program applications, and Labor Standards wage claims.
+
+Sources: [WY-DWS-NOTICE](#wy-dws-notice). **Boundary:** This is an agency-specific visible notice, not a live functional test, proof about WyoBiz or unemployment-claims availability, or evidence about the department's DNS or resilience architecture.
+
 ### MD01 — Maryland comparison
 
 Maryland's December 11 order assigns emergency coordination to the Department of Emergency Management and technical leadership to the Department of Information Technology; it calls the Maryland National Guard into state service. Its December 18 announcement describes an alternate process for continuing claimant certifications while the main unemployment system remained offline and distinguishes pending new claims.
@@ -60,11 +66,11 @@ In the 2023 UI audit, only one of ten in-depth state workforce agencies had deve
 
 Sources: [OIG-2023](#oig-2023). **Boundary:** Separate denominators, historical observations, not a national rate or Wyoming-specific finding.
 
-### UI03 — Federal grant design
+### UI03 — Federal grant design and cancellation chronology
 
-UIPL 07-23 announced $600 million for state UI IT modernization activities (up to $11.25 million per eligible state) and a separate $53 million for participation in department-sponsored activities (up to $1 million per eligible state). It favors incremental modular changes and encourages, but does not require, reusable open-source artifacts. Drawdown depends on approved project or participation submissions; outcome reporting is required for modernization.
+UIPL 07-23, issued May 26, 2023, originally announced $600 million for state UI IT modernization and $53 million for department-sponsored participation. The Fiscal Responsibility Act rescinded $1 billion in unobligated ARPA funds. UIPL 10-23 canceled 07-23 on July 13. The replacement UIPL 11-23 §4(d) offered approximately $200 million of state UI IT modernization funding, up to $11.25 million per eligible state subject to available funds and timely complete applications. The categories include cloud migration, modular/API approaches and measurable customer experience. A full project plan is required before drawdown, and recipients must report outcome metrics.
 
-Sources: [DOL-UIPL](#dol-uipl). **Boundary:** These are program funding opportunities and limits, not proof of actual state awards, drawdowns, delivered software or savings. The two components are distinct.
+Sources: [DOL-UIPL](#dol-uipl), [DOL-UIPL10](#dol-uipl10), [DOL-UIPL11](#dol-uipl11). **Boundary:** The original $600 million and $53 million were canceled opportunities, not currently available funds or awards additive to the replacement. The revised $200 million is a program opportunity, not actual Wyoming awards, drawdowns, delivered software or savings.
 
 ### UI04 — Open UI design
 
@@ -131,7 +137,7 @@ Sources: [WY-DWS](#wy-dws). **Boundary:** This is a distinct UI equity award ann
 
 ### dol-uipl
 
-[DOL UIPL 07-23, ARPA grant opportunity for UI IT modernization](https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2007-23/UIPL%2007-23.pdf). Publication: 2023. Checked: 2026-12-28. §3(a), §4(c)(i)–(iii), Attachment I. Official PDF extracted text reviewed.
+[DOL UIPL 07-23, ARPA grant opportunity for UI IT modernization](https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2007-23/UIPL%2007-23.pdf). Publication: 2023-05-26. Checked: 2026-12-28. §3(a), §4(c)(i)–(iii), Attachment I. Official PDF extracted text reviewed.
 
 ### dol-openui
 
@@ -140,6 +146,18 @@ Sources: [WY-DWS](#wy-dws). **Boundary:** This is a distinct UI equity award ann
 ### wy-dws
 
 [Wyoming DWS announcement of unemployment insurance equity grant](https://dws.wyo.gov/department-of-workforce-services-awarded-unemployment-insurance-equity-grant-for-wyoming/). Publication date not visible in retrieved text. Checked: 2026-12-28. Announcement body; amount and stated scope. Official agency page text reviewed; exact publication date not printed in retrieved text.
+
+### dol-uipl10
+
+[DOL UIPL 10-23, cancellation of ARPA-related guidance](https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2010-23/CTS%2050267-UIPL%20ARPA%20Rescission%20-%20SIGNED_DATED_NUMBERED%207.13.23.pdf). Publication: 2023-07-13. Checked: 2026-12-28. §§3–4 and references; pp. 1–3. Official PDF extracted text reviewed.
+
+### dol-uipl11
+
+[DOL UIPL 11-23, ARPA grant opportunities and national identity verification offering](https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2011-23/UIPL%2011-23%20%28Accessible%20PDF%29.pdf). Publication: 2023-07-13. Checked: 2026-12-28. §3(a), §4(c) and §4(d)(i)–(iv), pp. 26–28 for modernization; Attachment VI. Official accessible PDF extracted text reviewed; exact date corroborated by DOL guidance index and cancellation reference.
+
+### wy-dws-notice
+
+[Wyoming Department of Workforce Services contact page — temporary website outages](https://dws.wyo.gov/contact-us/). Publication date not visible in retrieved text. Checked: 2026-12-28. Page-top outage notice. Public official page extraction reviewed on check date; no direct functional transaction test.
 
 ## Source limits
 
