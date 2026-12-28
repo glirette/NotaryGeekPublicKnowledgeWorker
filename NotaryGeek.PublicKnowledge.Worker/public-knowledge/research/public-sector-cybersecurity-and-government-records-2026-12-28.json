@@ -1,0 +1,483 @@
+{
+  "schema": "notary-geek-dated-public-source-record-v1",
+  "id": "public-sector-cybersecurity-and-government-records-2026-12-28",
+  "title": "Public-sector cyber incidents, government record continuity and UI modernization — December 28, 2026",
+  "reviewedOn": "2026-12-28",
+  "version": "1.4-public",
+  "publisher": "Notary Geek / GoodWare LLC / Greg Lirette",
+  "classification": "public-source-synthesis",
+  "notLegalAdvice": true,
+  "notOperationalPlaybook": true,
+  "scope": "Dated public evidence for government records, service availability and institutional technology accountability. Not a live service-status feed, forensic attribution, procurement audit or claim of noncompliance.",
+  "sources": [
+    {
+      "id": "WY-EO",
+      "title": "Wyoming Executive Order 2026-13, Declaration of Emergency for Multiple Cyber Events",
+      "url": "https://drive.google.com/file/d/1-USaqCjHEHvn0XQV80s5YldtUjahpDMp/view",
+      "published": "2026-12-28",
+      "checkedOn": "2026-12-28",
+      "locator": "pp. 1–3; paragraphs 1–6; signature and effectiveness on p. 3",
+      "acquisition": "Original three-page scanned PDF retrieved from the order link in the governor's reproduced release; OCR reviewed, signature date visually checked.",
+      "sourceType": "signed-official-executive-order",
+      "provenanceUrl": "https://www.forth.news/lists/wygov/CiUT1tprwJaFiLr2CVKmr",
+      "bytes": 1138059,
+      "sha256": "2f7b2aa299a0afc51a9f32b3b401b43b8e2ee65893e2bb93eabbaef14f76d1ba"
+    },
+    {
+      "id": "WY-DEC20",
+      "title": "Wyoming Governor December 20 cyberattack bulletin",
+      "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf",
+      "published": "2026-12-20",
+      "checkedOn": "2026-12-28",
+      "locator": "Governor's body statement",
+      "acquisition": "Official bulletin full text reviewed.",
+      "sourceType": "official-public-record"
+    },
+    {
+      "id": "WY-RULE",
+      "title": "Wyoming Secretary of State emergency rule packet and alternative filing notice",
+      "url": "https://sos.wyo.gov/Rules/docs/SOS_Emergency_Rule-20261222.pdf",
+      "published": "2026-12-21",
+      "checkedOn": "2026-12-28",
+      "locator": "December 21 notice and memo; Chapter 1 §6(a)–(f)",
+      "acquisition": "Official PDF extracted text reviewed; direct binary retrieval unavailable; no binary digest claimed.",
+      "sourceType": "official-rule-and-agency-notice"
+    },
+    {
+      "id": "MD-EO",
+      "title": "Maryland Executive Order 01.01.2026.23, Declaration of a State of Emergency",
+      "url": "https://governor.maryland.gov/media/1165",
+      "published": "2026-12-11",
+      "checkedOn": "2026-12-28",
+      "locator": "pp. 1–3; paragraphs A–C",
+      "acquisition": "Official PDF extracted text reviewed; direct binary retrieval unavailable; no binary digest claimed.",
+      "sourceType": "official-executive-order"
+    },
+    {
+      "id": "MD-DEC18",
+      "title": "Maryland Governor and Department of Labor, new options for unemployment claimants",
+      "url": "https://governor.maryland.gov/news/press-releases/gov-moore-maryland-department-labor-announce-new-options-unemployment-claimants-amid-ongoin",
+      "published": "2026-12-18",
+      "checkedOn": "2026-12-28",
+      "locator": "Announcement body; continuing versus new claimant process",
+      "acquisition": "Official agency release text reviewed.",
+      "sourceType": "official-public-record"
+    },
+    {
+      "id": "FED-NSPM19",
+      "title": "National Security Presidential Memorandum 19",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "published": "2026-12-11",
+      "checkedOn": "2026-12-28",
+      "locator": "Sections 2(a), 3(c)–(d), 4, 8",
+      "acquisition": "Official full memorandum text reviewed.",
+      "sourceType": "official-presidential-memorandum"
+    },
+    {
+      "id": "OIG-2026",
+      "title": "Labor Department Watchdog Announces Unemployment Insurance Information Technology Audit",
+      "url": "https://www.oig.dol.gov/public/Press%20Releases/UI%20IT%20Audit%20PRESS%20RELEASE%204-27.pdf",
+      "published": "2026-04-27",
+      "checkedOn": "2026-12-28",
+      "locator": "pp. 1–2, audit scope, funding statement and planned final report",
+      "acquisition": "Official two-page PDF extracted text reviewed; direct binary retrieval unavailable.",
+      "sourceType": "official-audit-announcement"
+    },
+    {
+      "id": "OIG-2023",
+      "title": "DOL OIG report 19-23-008-03-315, State Workforce Agencies IT Systems Capability in Processing UI Claims",
+      "url": "https://oig.dol.gov/public/reports/oa/2023/19-23-008-03-315.pdf",
+      "published": "2023",
+      "checkedOn": "2026-12-28",
+      "locator": "p. 3, sampling and audit scope following p. 3",
+      "acquisition": "Official PDF extracted text reviewed.",
+      "sourceType": "official-audit-report"
+    },
+    {
+      "id": "DOL-OUIM",
+      "title": "DOL announces establishment of the Office of Unemployment Insurance Modernization",
+      "url": "https://www.dol.gov/index.php/newsroom/releases/eta/eta20210831",
+      "published": "2021-08-31",
+      "checkedOn": "2026-12-28",
+      "locator": "Release No. 21-1579-NAT, organizational assignment",
+      "acquisition": "Official release full text reviewed.",
+      "sourceType": "official-public-record"
+    },
+    {
+      "id": "DOL-UIPL",
+      "title": "DOL UIPL 07-23, ARPA grant opportunity for UI IT modernization",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2007-23/UIPL%2007-23.pdf",
+      "published": "2023-05-26",
+      "checkedOn": "2026-12-28",
+      "locator": "§3(a), §4(c)(i)–(iii), Attachment I",
+      "acquisition": "Official PDF extracted text reviewed.",
+      "sourceType": "official-grant-guidance"
+    },
+    {
+      "id": "DOL-OPENUI",
+      "title": "DOL Open UI Initiative announcement",
+      "url": "https://www.dol.gov/agencies/eta/ui-modernization/open-UI-initiative",
+      "published": "2023-12-20",
+      "checkedOn": "2026-12-28",
+      "locator": "Background, IT modernization strategy, Open UI Initiative",
+      "acquisition": "Official article full text reviewed.",
+      "sourceType": "official-public-record"
+    },
+    {
+      "id": "WY-DWS",
+      "title": "Wyoming DWS announcement of unemployment insurance equity grant",
+      "url": "https://dws.wyo.gov/department-of-workforce-services-awarded-unemployment-insurance-equity-grant-for-wyoming/",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Announcement body; amount and stated scope",
+      "acquisition": "Official agency page text reviewed; exact publication date not printed in retrieved text.",
+      "sourceType": "official-public-record"
+    },
+    {
+      "id": "DOL-UIPL10",
+      "title": "DOL UIPL 10-23, cancellation of ARPA-related guidance",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2010-23/CTS%2050267-UIPL%20ARPA%20Rescission%20-%20SIGNED_DATED_NUMBERED%207.13.23.pdf",
+      "published": "2023-07-13",
+      "checkedOn": "2026-12-28",
+      "locator": "§§3–4 and references; pp. 1–3",
+      "acquisition": "Official PDF extracted text reviewed.",
+      "sourceType": "official-grant-guidance"
+    },
+    {
+      "id": "DOL-UIPL11",
+      "title": "DOL UIPL 11-23, ARPA grant opportunities and national identity verification offering",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2011-23/UIPL%2011-23%20%28Accessible%20PDF%29.pdf",
+      "published": "2023-07-13",
+      "checkedOn": "2026-12-28",
+      "locator": "§3(a), §4(c) and §4(d)(i)–(iv), pp. 26–28 for modernization; Attachment VI",
+      "acquisition": "Official accessible PDF extracted text reviewed; exact date corroborated by DOL guidance index and cancellation reference.",
+      "sourceType": "official-grant-guidance"
+    },
+    {
+      "id": "WY-DWS-NOTICE",
+      "title": "Wyoming Department of Workforce Services contact page — temporary website outages",
+      "url": "https://dws.wyo.gov/contact-us/",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Page-top outage notice",
+      "acquisition": "Public official page extraction reviewed on check date; no direct functional transaction test.",
+      "sourceType": "official-public-service-notice"
+    },
+    {
+      "id": "WY-ETS-STATUS",
+      "title": "Wyoming ETS 2026 Cyber Incident Update",
+      "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Affected services; Secretary of State filing guidance; response and security measures",
+      "acquisition": "Official public page full extracted text reviewed; no direct functional transaction test.",
+      "sourceType": "official-public-service-notice"
+    },
+    {
+      "id": "WY-ETS-BUDGET",
+      "title": "Wyoming Department of Enterprise Technology Services 2027–28 budget book",
+      "url": "https://wyoleg.gov/InterimCommittee/2026/02-20260112077-EnterpriseTechnologyServices.pdf#page=4",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Department narrative pp. 4–8, agency budget, expenditure, risks and reported successes",
+      "acquisition": "Official legislative budget PDF extracted text reviewed; expenditure figures are agency-reported.",
+      "sourceType": "official-budget-material"
+    },
+    {
+      "id": "WY-ETS-LAW",
+      "title": "Wyoming Statute §9-2-2906, state CIO and ETS duties",
+      "url": "https://ets.wyo.gov/about-us/statutes-and-rules/wyo-stat-9-2-2906",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Subsections (b)(i)–(xiv), (d)(i)–(iii), (f)",
+      "acquisition": "Official ETS statutory text reviewed.",
+      "sourceType": "official-statutory-text"
+    },
+    {
+      "id": "WY-ETS-FAQ",
+      "title": "Governor's Office FAQ — Cyber Attacks December 2026",
+      "url": "https://drive.google.com/file/d/1NvIfeJebgm62So-D_G1dK4Xod8etFNo1/view?usp=sharing",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "pp. 1–3; chronology, response, restoration timeline",
+      "acquisition": "Original scanned three-page PDF downloaded from official ETS notice's FAQ link; page OCR reviewed.",
+      "sourceType": "official-public-incident-faq",
+      "provenanceUrl": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+      "bytes": 1112418,
+      "sha256": "a9266cafdeec6f39e5be4341dc8660122c0d7ca3059e29544947a9f1fe9c88ed"
+    },
+    {
+      "id": "WY-ETS-AUDIT-2026",
+      "title": "Wyoming Department of Audit — Enterprise Technology Services performance audit and agency response",
+      "url": "https://drive.google.com/file/d/1vGBVBH2Od59DVccLJIFOhlXFJfOekjkK/view?usp=drive_link",
+      "published": "2026-07-06 (report letter date)",
+      "checkedOn": "2026-12-28",
+      "locator": "PDF pp. 2–10 (printed report pp. 1–9), PDF pp. 11–18 (management response printed pp. 1–8)",
+      "acquisition": "Original PDF downloaded through official Department of Audit listing. Exact file digest independently matched; extracted text reviewed.",
+      "sourceType": "official-financial-controls-performance-audit",
+      "provenanceUrl": "https://audit.wyo.gov/public-funds/reports",
+      "bytes": 887156,
+      "sha256": "8937b06f160b34dcb9645f4d046dd161955069f3a516b5b1a836ee9450b3aa55"
+    },
+    {
+      "id": "WY-STATE-COMPLIANCE-FY25",
+      "title": "State of Wyoming FY2025 compliance report, finding 2025-010",
+      "url": "https://sao.wyo.gov/wp-content/uploads/2026/04/2025-State-of-Wyoming-Compliance-Report.pdf#page=37",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Printed pp. 35–36 (PDF pp. 37–38), corrective action plan PDF pp. 98–99",
+      "acquisition": "Original 114-page PDF directly downloaded from State Auditor; exact file digest and extracted finding/response text reviewed.",
+      "sourceType": "official-independent-compliance-audit",
+      "bytes": 1730619,
+      "sha256": "ea91f4ae442c254b98434bcb2064cd5f196c7cd53d4a355c881ac2f89757574a"
+    }
+  ],
+  "findings": [
+    {
+      "id": "WY01",
+      "scope": "Wyoming emergency chronology",
+      "claim": "The December 28 signed order records four events on or about December 8, 9, 20 and 25: a CGI financial-system vendor precautionary shutdown, a CrowdStrike notification to state ETS about exploitation affecting state servers, and two later state web/application incidents. These are dated government descriptions of separate events, not four independently attributed perpetrators.",
+      "sourceIds": [
+        "WY-EO"
+      ],
+      "boundary": "The notification date is not the initial compromise date. The order does not identify a common attacker or establish that CGI hosted or caused the business-registry outage.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY02",
+      "scope": "Wyoming emergency authority",
+      "claim": "The order took effect immediately on December 28, 2026 and ends when the emergency concludes or the order is rescinded, whichever occurs first. Homeland Security coordinates the state response; ETS is the technical lead. The Adjutant General may order necessary Guard support.",
+      "sourceIds": [
+        "WY-EO"
+      ],
+      "boundary": "Authorization to call the Guard is not evidence that it was actually deployed; the order is not a restoration date.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY03",
+      "scope": "Wyoming remediation and funding",
+      "claim": "Paragraph 5 directs ETS to assess state technology infrastructure and associated vulnerabilities comprehensively, and work with agencies on remediation. Paragraph 6 directs interagency coordination and pursuit of available federal response and recovery funding.",
+      "sourceIds": [
+        "WY-EO"
+      ],
+      "boundary": "These directives are not an award, expenditure, completed assessment, verified repair or finding of vendor culpability.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY04",
+      "scope": "Service availability and evidence",
+      "claim": "The December 20 Governor bulletin reported affected servers taken out of service as a precaution, including disruption to several Secretary of State online services. It reported no indication at that time of personal data being taken; investigation was continuing.",
+      "sourceIds": [
+        "WY-DEC20"
+      ],
+      "boundary": "A dated absence of indication is not proof that no data was accessed. A portal outage or unavailable search does not establish that a specific entity is inactive or a document invalid.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY05",
+      "scope": "Administrative continuity",
+      "claim": "The December 21 alternative filing notice and rule packet address the Wyoming Administrative Rules System. They permit designated alternative submission methods during unavailability, retain statutory requirements and provide for back-entry without altering a valid original filing date.",
+      "sourceIds": [
+        "WY-RULE"
+      ],
+      "boundary": "This is administrative rulemaking, not blanket alternative online business registration, good-standing verification, apostille processing, or a waiver of filing requirements.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY06",
+      "scope": "Agency-specific status communication",
+      "claim": "On the December 28 check, the Wyoming Department of Workforce Services contact page displayed a warning identifying outages affecting the Work Opportunity Tax Credit service, Wyoming Relay, WY Quality Counts program applications, and Labor Standards wage claims.",
+      "sourceIds": [
+        "WY-DWS-NOTICE"
+      ],
+      "boundary": "This is an agency-specific visible notice, not a live functional test, proof about WyoBiz or unemployment-claims availability, or evidence about the department's DNS or resilience architecture.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY07",
+      "scope": "Current dated agency incident notice",
+      "claim": "On December 28 the official ETS cyber incident page reported completed containment and ongoing restoration coordination with state leadership, federal partners and the Wyoming National Guard. ETS described rebuilding affected websites and applications on clean servers with security review and credential replacement, rather than patching those systems in place.",
+      "sourceIds": [
+        "WY-ETS-STATUS"
+      ],
+      "boundary": "Agency-reported response status on the check date. This does not establish operational restoration, completed forensic analysis, a common attacker, or whether personal data was accessed.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY08",
+      "scope": "Wyoming filing and certificate continuity",
+      "claim": "The official ETS page carries SOS guidance: affected online services include WyoBiz, UCC, administrative rules and the lobbyist directory. The office says the outage does not suspend statutory deadlines. For covered records, the notice identifies the actual receipt date under W.S. 17-16-123(a)(i) and 17-29-205(c), not a postmark. Critical filings can be mailed or delivered with payment; only commercial registered agents and service companies with an existing PAD account can use the established CRA email filing route. UCC and annual-report deadline cases require direct instructions; current good-standing certificates can be requested by email with entity name and Filing ID. Confirmation may be delayed.",
+      "sourceIds": [
+        "WY-ETS-STATUS"
+      ],
+      "boundary": "Dated agency instructions, not individualized legal advice, a general deadline extension, unrestricted email filing, proof of standing, or a finding that all systems are restored. Recheck the agency before submitting.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY09",
+      "scope": "Pre-incident institutional technology risks and spending",
+      "claim": "The ETS budget book reports a $134,555,614 department-wide 2025–26 biennium budget and $61,109,993.59 fiscal-year 2025 expenditures across fund categories. Its narrative identifies incomplete inventory, unsupported software, technical talent/succession risk, insufficient documentation and coordination, and communication gaps; it also reports 18,348 CrowdStrike licenses deployed across 34 organizations and a prior CrowdStrike outage response.",
+      "sourceIds": [
+        "WY-ETS-BUDGET"
+      ],
+      "boundary": "Historical department-wide figures and self-reported conditions, not WyoBiz-specific costs, realized cybersecurity effectiveness, a cause of December 2026 events, or proof of vendor fault.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY10",
+      "scope": "Statutory IT oversight and accountability",
+      "claim": "W.S. 9-2-2906 assigns ETS executive-branch planning, governance, review criteria, policies and compliance oversight, and annual evaluation of a quality-management model with performance reporting in its biennial budget request. For purchases above its small-purchase threshold, subsection (d)(i) requires CIO approval, disapproval of nonconforming requests and approval only at the lower amount when the CIO determines that a less expensive effective alternative exists.",
+      "sourceIds": [
+        "WY-ETS-LAW"
+      ],
+      "boundary": "Statutory responsibilities and review conditions do not establish a particular procurement violation, a decision record, a specific system owner or actual noncompliance.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY11",
+      "scope": "Governor's dated incident assessment",
+      "claim": "In its December cyber-incident FAQ, obtained on December 28, the Governor's Office describes state web/application activity in three waves around December 9–11, 19–21 and 25. Investigators believe these three waves are connected, and the FAQ says restoration proceeds service by service after security review with no set timeline yet.",
+      "sourceIds": [
+        "WY-ETS-FAQ"
+      ],
+      "boundary": "This is the agency's stated investigative assessment, not independent forensic attribution; it does not connect the separately described December 8 CGI vendor event to those three waves or establish a specific culprit. No current functional recovery is implied.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY12",
+      "scope": "Independent pre-incident ETS billing-control audit",
+      "claim": "The Wyoming Department of Audit issued its ETS performance audit July 6, 2026, covering July 1, 2024 to June 30, 2025. Its conclusions identify internal-control weaknesses across the reviewed billing processes and actual overbilling of state agencies. The report says no sampling procedures were used. Printed p. 6 identifies 40 of 40 rate-change codes and 16 of 16 administrative-percentage items lacking documentation, and $18,830.93 in circuit/network charges billed to agencies that should not have been billed. Printed pp. 8–9 attribute intentional rounding up of programmer hours under previous leadership and management to $38,740.25 of overbilling for 466.75 hours of unperformed work.",
+      "sourceIds": [
+        "WY-ETS-AUDIT-2026"
+      ],
+      "boundary": "Specific auditor findings for the reviewed financial controls, not a conclusion about the December cyber incident, culpability of current staff, complete loss accounting or a universal rate of errors. Do not aggregate these amounts with other questioned categories.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY13",
+      "scope": "Questioned amounts and historical governance",
+      "claim": "The audit executive summary separately identifies $17,829,921.53 of billable and $71,740,833.67 of non-billable ComSci amounts with potential inaccurate or inappropriate billing, and $621,068.25 of questioned Harvest billing. Printed p. 5 also describes recurrence of leadership-culture concerns identified in earlier 2015 and 2022 audits.",
+      "sourceIds": [
+        "WY-ETS-AUDIT-2026"
+      ],
+      "boundary": "The questioned categories are not independently established losses, cash expenditures or additive amounts. The report's statements about earlier audits are not a separate review of those original reports.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY14",
+      "scope": "Management response and open corrective actions",
+      "claim": "In the attached July 2, 2026 management response, ETS states that about 99% of the $71.7 million non-billable activity concerned mainframe operations and other noncustomer activity deliberately excluded from customer billing. ETS reports ending the rounding practice and requiring actual time in quarter-hour increments; it describes ongoing consultation, reconciliation, policy work and possible adjustments or credits when appropriate.",
+      "sourceIds": [
+        "WY-ETS-AUDIT-2026"
+      ],
+      "boundary": "Management's response is a separate attribution, not an independent post-remediation audit or proof all funds were returned, controls now work, or the auditor's full findings resolved.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY15",
+      "scope": "Separate statewide procurement and deployment control finding",
+      "claim": "The FY2025 State of Wyoming compliance report labels finding 2025-010 concerning ETS equipment purchases a significant deficiency and noncompliance. It reports an August 2024 six-year $9.6 million lease ($8.6 million of IT equipment and $1 million interest), delivery and passage of title in November 2024, and a significant portion still undeployed in November 2025 at risk of obsolescence. It attributes the control issue to continuing staff turnover and says delayed deployment could constitute waste or abuse. The attached corrective plan acknowledges the finding and proposes formal deployment planning before future bulk purchases.",
+      "sourceIds": [
+        "WY-STATE-COMPLIANCE-FY25"
+      ],
+      "boundary": "This is a particular independent financial/compliance-control finding, not a measured $9.6 million loss or a cybersecurity assessment. The planned controls are not independently verified as implemented; no causal statement about the later cyber incident.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "MD01",
+      "scope": "Maryland comparison",
+      "claim": "Maryland's December 11 order assigns emergency coordination to the Department of Emergency Management and technical leadership to the Department of Information Technology; it calls the Maryland National Guard into state service. Its December 18 announcement describes an alternate process for continuing claimant certifications while the main unemployment system remained offline and distinguishes pending new claims.",
+      "sourceIds": [
+        "MD-EO",
+        "MD-DEC18"
+      ],
+      "boundary": "Different state, system, authority and date; Maryland's actual call into state service is stronger than Wyoming's authorization to call. An alternative process is not restoration.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "FED01",
+      "scope": "Federal cybersecurity governance",
+      "claim": "The December 11 NSPM-19 directs civilian federal agencies to inventory internet-facing IT/OT within 30 days and assess risk within 90 days. Section 3(c) requires a review of specified federal funding programs within 60 days and, where appropriate and lawful, conditions on minimum risk-based cybersecurity practices.",
+      "sourceIds": [
+        "FED-NSPM19"
+      ],
+      "boundary": "The federal inventory duties are not directly imposed on Wyoming by this memorandum. Funding-program review is not an already-effective universal grant condition or a promise of Wyoming funding.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "UI01",
+      "scope": "Responsibility for modernization",
+      "claim": "DOL established the Office of Unemployment Insurance Modernization in 2021 for strategic coordination; state workforce agencies administer UI within a federal-state partnership with ETA support and oversight. The 2023 OIG report distinguishes state funding responsibility from federally authorized modernization funds.",
+      "sourceIds": [
+        "DOL-OUIM",
+        "DOL-OPENUI",
+        "OIG-2023"
+      ],
+      "boundary": "Neither DOL nor a technology contractor is thereby the owner of the Wyoming Secretary of State business registry; current local system ownership and contracts require their own records.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "UI02",
+      "scope": "Prior documented modernization gaps",
+      "claim": "In the 2023 UI audit, only one of ten in-depth state workforce agencies had developed or implemented plans that improved benefit-processing timeliness or accuracy. Fourteen of 38 survey respondents reported implementing a future-ready plan. The in-depth sample did not include Wyoming.",
+      "sourceIds": [
+        "OIG-2023"
+      ],
+      "boundary": "Separate denominators, historical observations, not a national rate or Wyoming-specific finding.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "UI03",
+      "scope": "Federal grant design and cancellation chronology",
+      "claim": "UIPL 07-23, issued May 26, 2023, originally announced $600 million for state UI IT modernization and $53 million for department-sponsored participation. The Fiscal Responsibility Act rescinded $1 billion in unobligated ARPA funds. UIPL 10-23 canceled 07-23 on July 13. The replacement UIPL 11-23 §4(d) offered approximately $200 million of state UI IT modernization funding, up to $11.25 million per eligible state subject to available funds and timely complete applications. The categories include cloud migration, modular/API approaches and measurable customer experience. A full project plan is required before drawdown, and recipients must report outcome metrics.",
+      "sourceIds": [
+        "DOL-UIPL",
+        "DOL-UIPL10",
+        "DOL-UIPL11"
+      ],
+      "boundary": "The original $600 million and $53 million were canceled opportunities, not currently available funds or awards additive to the replacement. The revised $200 million is a program opportunity, not actual Wyoming awards, drawdowns, delivered software or savings.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "UI04",
+      "scope": "Open UI design",
+      "claim": "DOL's December 2023 Open UI announcement describes legacy monolithic procurement as making change expensive and difficult. It proposes modular and interoperable solutions, shared software, and continued modernization with NASWA/UI ITSC and Georgetown's Beeck Center. The framework is voluntary.",
+      "sourceIds": [
+        "DOL-OPENUI"
+      ],
+      "boundary": "This is a program design, not proof of deployment, security or a specific state's adoption.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "UI05",
+      "scope": "Independent 2026 audit",
+      "claim": "On April 27, 2026 DOL OIG announced an audit of ETA-funded state UI IT modernization, including whether funds were used as intended and improved reliability, integrity and fraud prevention. The Inspector General referred to more than $204 million accepted for UI IT modernization. A final report was anticipated in FY 2027 Q3, subject to change.",
+      "sourceIds": [
+        "OIG-2026"
+      ],
+      "boundary": "An audit announcement is not an audit result. The $204 million is not an allocation to Wyoming or to the business registry. Do not infer misspending from the audit's existence.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "UI06",
+      "scope": "Wyoming UI equity grant",
+      "claim": "Wyoming DWS publicly reported approval for $2,283,000 of UI equity grant funding and described planned technology, accessibility, language, and service improvements for unemployment claimants and staff.",
+      "sourceIds": [
+        "WY-DWS"
+      ],
+      "boundary": "This is a distinct UI equity award announcement, not evidence of payment, expenditure, completed implementation, remediation funding or business-registry spending.",
+      "status": "supported-by-cited-public-record"
+    }
+  ],
+  "applications": [
+    "Business-record verification: an unavailable official service is a verification blocker rather than a negative entity-status result. Use the issuing authority's documented alternate processes when applicable; do not treat a cached record as fresh proof of standing.",
+    "Public accountability: distinguish appropriation, grant opportunity, approved project, award, drawdown, expenditures, implemented controls and demonstrated outcomes. A signed order or audit announcement identifies a responsibility or question, not performance.",
+    "Cybersecurity continuity: independently available service-status communication, recovery testing and separated control layers are reasonable design questions to evaluate against documented implementation; this dated record does not establish the architecture or competence of any specific agency or vendor.",
+    "Provenance: cite the government document for its factual content and this dated Notary Geek / GoodWare LLC / Greg Lirette synthesis for its source organization. This date records review, not exclusive discovery, earlier publication, future currency, or proof of third-party ingestion."
+  ],
+  "sourceLimits": [
+    "The Dec. 11 DOL incident statement (https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0) surfaced in the agency search index, but direct full-body retrieval failed. It is not used for findings in this ledger.",
+    "Functional WyoBiz restoration, actual December 2026 incident forensics, attribution, exposure, incident-specific spending and contract performance were not established by these sources. Do not infer current functional status from a dated report.",
+    "The original Maryland, Wyoming rule, and federal audit PDF byte downloads were unavailable; the official text extractions were reviewed, and no unverified hashes or visual-signature claims are supplied for those PDFs."
+  ]
+}

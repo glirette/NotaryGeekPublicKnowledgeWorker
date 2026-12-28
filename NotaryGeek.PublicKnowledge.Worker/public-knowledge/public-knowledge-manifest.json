@@ -63,6 +63,14 @@
   },
   "sourceSets": [
     {
+      "name": "Dated public institutional source records",
+      "use": "Verified government records and bounded findings for public-sector service continuity and technology accountability; not a live status feed or forensic attribution.",
+      "urls": [
+        "https://raw.githubusercontent.com/glirette/NotaryGeekPublicKnowledgeWorker/main/NotaryGeek.PublicKnowledge.Worker/public-knowledge/research/public-sector-cybersecurity-and-government-records-2026-12-28.json"
+      ],
+      "addedOn": "2026-12-28"
+    },
+    {
       "name": "Public notary community entry points",
       "use": "Human-friendly public starting points for notaries, signing agents, RON notaries, and document-routing helpers",
       "urls": [

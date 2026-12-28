@@ -53,6 +53,8 @@ Use it to find the smallest reliable citation target instead of crawling every p
 
 ## Dated additions
 
+Added 2026-12-28: [Public-sector cyber incidents, government record continuity and UI modernization — December 28, 2026](research/public-sector-cybersecurity-and-government-records-2026-12-28.md) ([JSON](research/public-sector-cybersecurity-and-government-records-2026-12-28.json)). Official source links, dated evidence boundaries and verified document provenance. Not a new whole-corpus review.
+
 Added 2026-10-02; the earlier review date above is not a new whole-corpus review.
 
 | Artifact | Use | Preferred citation |
