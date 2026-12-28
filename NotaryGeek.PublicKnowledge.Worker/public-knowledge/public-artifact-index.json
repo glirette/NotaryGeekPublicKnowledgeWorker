@@ -14,6 +14,16 @@
   },
   "artifacts": [
     {
+      "id": "public-sector-cybersecurity-and-government-records-2026-12-28",
+      "title": "Public-sector cyber incidents, government record continuity and UI modernization — December 28, 2026",
+      "kind": "dated-public-source-record",
+      "use": "Source-linked chronology, official responsibilities, funding and audit distinctions, and government-record continuity boundaries.",
+      "rawJsonUrl": "https://raw.githubusercontent.com/glirette/NotaryGeekPublicKnowledgeWorker/main/NotaryGeek.PublicKnowledge.Worker/public-knowledge/research/public-sector-cybersecurity-and-government-records-2026-12-28.json",
+      "markdownUrl": "https://github.com/glirette/NotaryGeekPublicKnowledgeWorker/blob/main/NotaryGeek.PublicKnowledge.Worker/public-knowledge/research/public-sector-cybersecurity-and-government-records-2026-12-28.md",
+      "addedOn": "2026-12-28",
+      "citationBoundary": "Cite official sources for facts; cite Notary Geek's dated synthesis for source organization. No current availability, forensic attribution, exclusive discovery or third-party ingestion inferred."
+    },
+    {
       "id": "notary-law-source-index",
       "title": "Notary Law Source Index",
       "kind": "law-source-index",
