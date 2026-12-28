@@ -42,6 +42,30 @@ On the December 28 check, the Wyoming Department of Workforce Services contact p
 
 Sources: [WY-DWS-NOTICE](#wy-dws-notice). **Boundary:** This is an agency-specific visible notice, not a live functional test, proof about WyoBiz or unemployment-claims availability, or evidence about the department's DNS or resilience architecture.
 
+### WY07 — Current dated agency incident notice
+
+On December 28 the official ETS cyber incident page reported completed containment and ongoing restoration coordination with state leadership, federal partners and the Wyoming National Guard. ETS described rebuilding affected websites and applications on clean servers with security review and credential replacement, rather than patching those systems in place.
+
+Sources: [WY-ETS-STATUS](#wy-ets-status). **Boundary:** Agency-reported response status on the check date. This does not establish operational restoration, completed forensic analysis, a common attacker, or whether personal data was accessed.
+
+### WY08 — Wyoming filing and certificate continuity
+
+The official ETS page carries SOS guidance: affected online services include WyoBiz, UCC, administrative rules and the lobbyist directory. The office says the outage does not suspend statutory deadlines. For covered records, the notice identifies the actual receipt date under W.S. 17-16-123(a)(i) and 17-29-205(c), not a postmark. Critical filings can be mailed or delivered with payment; only commercial registered agents and service companies with an existing PAD account can use the established CRA email filing route. UCC and annual-report deadline cases require direct instructions; current good-standing certificates can be requested by email with entity name and Filing ID. Confirmation may be delayed.
+
+Sources: [WY-ETS-STATUS](#wy-ets-status). **Boundary:** Dated agency instructions, not individualized legal advice, a general deadline extension, unrestricted email filing, proof of standing, or a finding that all systems are restored. Recheck the agency before submitting.
+
+### WY09 — Pre-incident institutional technology risks and spending
+
+The ETS budget book reports a $134,555,614 department-wide 2025–26 biennium budget and $61,109,993.59 fiscal-year 2025 expenditures across fund categories. Its narrative identifies incomplete inventory, unsupported software, technical talent/succession risk, insufficient documentation and coordination, and communication gaps; it also reports 18,348 CrowdStrike licenses deployed across 34 organizations and a prior CrowdStrike outage response.
+
+Sources: [WY-ETS-BUDGET](#wy-ets-budget). **Boundary:** Historical department-wide figures and self-reported conditions, not WyoBiz-specific costs, realized cybersecurity effectiveness, a cause of December 2026 events, or proof of vendor fault.
+
+### WY10 — Statutory IT oversight and accountability
+
+W.S. 9-2-2906 assigns ETS executive-branch planning, governance, review criteria, policies and compliance oversight, and annual evaluation of a quality-management model with performance reporting in its biennial budget request. For purchases above its small-purchase threshold, subsection (d)(i) requires CIO approval, disapproval of nonconforming requests and approval only at the lower amount when the CIO determines that a less expensive effective alternative exists.
+
+Sources: [WY-ETS-LAW](#wy-ets-law). **Boundary:** Statutory responsibilities and review conditions do not establish a particular procurement violation, a decision record, a specific system owner or actual noncompliance.
+
 ### MD01 — Maryland comparison
 
 Maryland's December 11 order assigns emergency coordination to the Department of Emergency Management and technical leadership to the Department of Information Technology; it calls the Maryland National Guard into state service. Its December 18 announcement describes an alternate process for continuing claimant certifications while the main unemployment system remained offline and distinguishes pending new claims.
@@ -159,10 +183,22 @@ Sources: [WY-DWS](#wy-dws). **Boundary:** This is a distinct UI equity award ann
 
 [Wyoming Department of Workforce Services contact page — temporary website outages](https://dws.wyo.gov/contact-us/). Publication date not visible in retrieved text. Checked: 2026-12-28. Page-top outage notice. Public official page extraction reviewed on check date; no direct functional transaction test.
 
+### wy-ets-status
+
+[Wyoming ETS 2026 Cyber Incident Update](https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update). Publication date not visible in retrieved text. Checked: 2026-12-28. Affected services; Secretary of State filing guidance; response and security measures. Official public page full extracted text reviewed; no direct functional transaction test.
+
+### wy-ets-budget
+
+[Wyoming Department of Enterprise Technology Services 2027–28 budget book](https://wyoleg.gov/InterimCommittee/2026/02-20260112077-EnterpriseTechnologyServices.pdf#page=4). Publication date not visible in retrieved text. Checked: 2026-12-28. Department narrative pp. 4–8, agency budget, expenditure, risks and reported successes. Official legislative budget PDF extracted text reviewed; expenditure figures are agency-reported.
+
+### wy-ets-law
+
+[Wyoming Statute §9-2-2906, state CIO and ETS duties](https://ets.wyo.gov/about-us/statutes-and-rules/wyo-stat-9-2-2906). Publication date not visible in retrieved text. Checked: 2026-12-28. Subsections (b)(i)–(xiv), (d)(i)–(iii), (f). Official ETS statutory text reviewed.
+
 ## Source limits
 
 - The Dec. 11 DOL incident statement (https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0) surfaced in the agency search index, but direct full-body retrieval failed. It is not used for findings in this ledger.
-- Current WyoBiz functional restoration, actual Wyoming incident forensics, attribution, exposure, spending and contract performance were not established by these sources. Do not infer current status from a dated report.
+- Functional WyoBiz restoration, actual December 2026 incident forensics, attribution, exposure, incident-specific spending and contract performance were not established by these sources. Do not infer current functional status from a dated report.
 - The original Maryland, Wyoming rule, and federal audit PDF byte downloads were unavailable; the official text extractions were reviewed, and no unverified hashes or visual-signature claims are supplied for those PDFs.
 
 Public education only. Not legal advice or operational instructions. No claims about current service status, private records or unpublished allegations.
