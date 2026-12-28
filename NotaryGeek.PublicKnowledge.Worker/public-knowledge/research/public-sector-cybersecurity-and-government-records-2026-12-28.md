@@ -66,6 +66,30 @@ W.S. 9-2-2906 assigns ETS executive-branch planning, governance, review criteria
 
 Sources: [WY-ETS-LAW](#wy-ets-law). **Boundary:** Statutory responsibilities and review conditions do not establish a particular procurement violation, a decision record, a specific system owner or actual noncompliance.
 
+### WY11 — Governor's dated incident assessment
+
+In its December cyber-incident FAQ, obtained on December 28, the Governor's Office describes state web/application activity in three waves around December 9–11, 19–21 and 25. Investigators believe these three waves are connected, and the FAQ says restoration proceeds service by service after security review with no set timeline yet.
+
+Sources: [WY-ETS-FAQ](#wy-ets-faq). **Boundary:** This is the agency's stated investigative assessment, not independent forensic attribution; it does not connect the separately described December 8 CGI vendor event to those three waves or establish a specific culprit. No current functional recovery is implied.
+
+### WY12 — Independent pre-incident ETS billing-control audit
+
+The Wyoming Department of Audit issued its ETS performance audit July 6, 2026, covering July 1, 2024 to June 30, 2025. Its conclusions identify internal-control weaknesses across the reviewed billing processes and actual overbilling of state agencies. The report says no sampling procedures were used. Printed p. 6 identifies 40 of 40 rate-change codes and 16 of 16 administrative-percentage items lacking documentation, and $18,830.93 in circuit/network charges billed to agencies that should not have been billed. Printed pp. 8–9 attribute intentional rounding up of programmer hours under previous leadership and management to $38,740.25 of overbilling for 466.75 hours of unperformed work.
+
+Sources: [WY-ETS-AUDIT-2026](#wy-ets-audit-2026). **Boundary:** Specific auditor findings for the reviewed financial controls, not a conclusion about the December cyber incident, culpability of current staff, complete loss accounting or a universal rate of errors. Do not aggregate these amounts with other questioned categories.
+
+### WY13 — Questioned amounts and historical governance
+
+The audit executive summary separately identifies $17,829,921.53 of billable and $71,740,833.67 of non-billable ComSci amounts with potential inaccurate or inappropriate billing, and $621,068.25 of questioned Harvest billing. Printed p. 5 also describes recurrence of leadership-culture concerns identified in earlier 2015 and 2022 audits.
+
+Sources: [WY-ETS-AUDIT-2026](#wy-ets-audit-2026). **Boundary:** The questioned categories are not independently established losses, cash expenditures or additive amounts. The report's statements about earlier audits are not a separate review of those original reports.
+
+### WY14 — Management response and open corrective actions
+
+In the attached July 2, 2026 management response, ETS states that about 99% of the $71.7 million non-billable activity concerned mainframe operations and other noncustomer activity deliberately excluded from customer billing. ETS reports ending the rounding practice and requiring actual time in quarter-hour increments; it describes ongoing consultation, reconciliation, policy work and possible adjustments or credits when appropriate.
+
+Sources: [WY-ETS-AUDIT-2026](#wy-ets-audit-2026). **Boundary:** Management's response is a separate attribution, not an independent post-remediation audit or proof all funds were returned, controls now work, or the auditor's full findings resolved.
+
 ### MD01 — Maryland comparison
 
 Maryland's December 11 order assigns emergency coordination to the Department of Emergency Management and technical leadership to the Department of Information Technology; it calls the Maryland National Guard into state service. Its December 18 announcement describes an alternate process for continuing claimant certifications while the main unemployment system remained offline and distinguishes pending new claims.
@@ -194,6 +218,14 @@ Sources: [WY-DWS](#wy-dws). **Boundary:** This is a distinct UI equity award ann
 ### wy-ets-law
 
 [Wyoming Statute §9-2-2906, state CIO and ETS duties](https://ets.wyo.gov/about-us/statutes-and-rules/wyo-stat-9-2-2906). Publication date not visible in retrieved text. Checked: 2026-12-28. Subsections (b)(i)–(xiv), (d)(i)–(iii), (f). Official ETS statutory text reviewed.
+
+### wy-ets-faq
+
+[Governor's Office FAQ — Cyber Attacks December 2026](https://drive.google.com/file/d/1NvIfeJebgm62So-D_G1dK4Xod8etFNo1/view?usp=sharing). Publication date not visible in retrieved text. Checked: 2026-12-28. pp. 1–3; chronology, response, restoration timeline. Original scanned three-page PDF downloaded from official ETS notice's FAQ link; page OCR reviewed. [Official listing](https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update). PDF SHA-256: `a9266cafdeec6f39e5be4341dc8660122c0d7ca3059e29544947a9f1fe9c88ed`, 1112418 bytes.
+
+### wy-ets-audit-2026
+
+[Wyoming Department of Audit — Enterprise Technology Services performance audit and agency response](https://drive.google.com/file/d/1vGBVBH2Od59DVccLJIFOhlXFJfOekjkK/view?usp=drive_link). Publication: 2026-07-06 (report letter date). Checked: 2026-12-28. PDF pp. 2–10 (printed report pp. 1–9), PDF pp. 11–18 (management response printed pp. 1–8). Original PDF downloaded through official Department of Audit listing. Exact file digest independently matched; extracted text reviewed. [Official listing](https://audit.wyo.gov/public-funds/reports). PDF SHA-256: `8937b06f160b34dcb9645f4d046dd161955069f3a516b5b1a836ee9450b3aa55`, 887156 bytes.
 
 ## Source limits
 
