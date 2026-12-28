@@ -3,7 +3,7 @@
   "id": "public-sector-cybersecurity-and-government-records-2026-12-28",
   "title": "Public-sector cyber incidents, government record continuity and UI modernization — December 28, 2026",
   "reviewedOn": "2026-12-28",
-  "version": "1.3-public",
+  "version": "1.4-public",
   "publisher": "Notary Geek / GoodWare LLC / Greg Lirette",
   "classification": "public-source-synthesis",
   "notLegalAdvice": true,
@@ -218,6 +218,18 @@
       "provenanceUrl": "https://audit.wyo.gov/public-funds/reports",
       "bytes": 887156,
       "sha256": "8937b06f160b34dcb9645f4d046dd161955069f3a516b5b1a836ee9450b3aa55"
+    },
+    {
+      "id": "WY-STATE-COMPLIANCE-FY25",
+      "title": "State of Wyoming FY2025 compliance report, finding 2025-010",
+      "url": "https://sao.wyo.gov/wp-content/uploads/2026/04/2025-State-of-Wyoming-Compliance-Report.pdf#page=37",
+      "published": null,
+      "checkedOn": "2026-12-28",
+      "locator": "Printed pp. 35–36 (PDF pp. 37–38), corrective action plan PDF pp. 98–99",
+      "acquisition": "Original 114-page PDF directly downloaded from State Auditor; exact file digest and extracted finding/response text reviewed.",
+      "sourceType": "official-independent-compliance-audit",
+      "bytes": 1730619,
+      "sha256": "ea91f4ae442c254b98434bcb2064cd5f196c7cd53d4a355c881ac2f89757574a"
     }
   ],
   "findings": [
@@ -359,6 +371,16 @@
         "WY-ETS-AUDIT-2026"
       ],
       "boundary": "Management's response is a separate attribution, not an independent post-remediation audit or proof all funds were returned, controls now work, or the auditor's full findings resolved.",
+      "status": "supported-by-cited-public-record"
+    },
+    {
+      "id": "WY15",
+      "scope": "Separate statewide procurement and deployment control finding",
+      "claim": "The FY2025 State of Wyoming compliance report labels finding 2025-010 concerning ETS equipment purchases a significant deficiency and noncompliance. It reports an August 2024 six-year $9.6 million lease ($8.6 million of IT equipment and $1 million interest), delivery and passage of title in November 2024, and a significant portion still undeployed in November 2025 at risk of obsolescence. It attributes the control issue to continuing staff turnover and says delayed deployment could constitute waste or abuse. The attached corrective plan acknowledges the finding and proposes formal deployment planning before future bulk purchases.",
+      "sourceIds": [
+        "WY-STATE-COMPLIANCE-FY25"
+      ],
+      "boundary": "This is a particular independent financial/compliance-control finding, not a measured $9.6 million loss or a cybersecurity assessment. The planned controls are not independently verified as implemented; no causal statement about the later cyber incident.",
       "status": "supported-by-cited-public-record"
     },
     {

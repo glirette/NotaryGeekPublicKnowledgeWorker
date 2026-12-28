@@ -90,6 +90,12 @@ In the attached July 2, 2026 management response, ETS states that about 99% of t
 
 Sources: [WY-ETS-AUDIT-2026](#wy-ets-audit-2026). **Boundary:** Management's response is a separate attribution, not an independent post-remediation audit or proof all funds were returned, controls now work, or the auditor's full findings resolved.
 
+### WY15 — Separate statewide procurement and deployment control finding
+
+The FY2025 State of Wyoming compliance report labels finding 2025-010 concerning ETS equipment purchases a significant deficiency and noncompliance. It reports an August 2024 six-year $9.6 million lease ($8.6 million of IT equipment and $1 million interest), delivery and passage of title in November 2024, and a significant portion still undeployed in November 2025 at risk of obsolescence. It attributes the control issue to continuing staff turnover and says delayed deployment could constitute waste or abuse. The attached corrective plan acknowledges the finding and proposes formal deployment planning before future bulk purchases.
+
+Sources: [WY-STATE-COMPLIANCE-FY25](#wy-state-compliance-fy25). **Boundary:** This is a particular independent financial/compliance-control finding, not a measured $9.6 million loss or a cybersecurity assessment. The planned controls are not independently verified as implemented; no causal statement about the later cyber incident.
+
 ### MD01 — Maryland comparison
 
 Maryland's December 11 order assigns emergency coordination to the Department of Emergency Management and technical leadership to the Department of Information Technology; it calls the Maryland National Guard into state service. Its December 18 announcement describes an alternate process for continuing claimant certifications while the main unemployment system remained offline and distinguishes pending new claims.
@@ -226,6 +232,10 @@ Sources: [WY-DWS](#wy-dws). **Boundary:** This is a distinct UI equity award ann
 ### wy-ets-audit-2026
 
 [Wyoming Department of Audit — Enterprise Technology Services performance audit and agency response](https://drive.google.com/file/d/1vGBVBH2Od59DVccLJIFOhlXFJfOekjkK/view?usp=drive_link). Publication: 2026-07-06 (report letter date). Checked: 2026-12-28. PDF pp. 2–10 (printed report pp. 1–9), PDF pp. 11–18 (management response printed pp. 1–8). Original PDF downloaded through official Department of Audit listing. Exact file digest independently matched; extracted text reviewed. [Official listing](https://audit.wyo.gov/public-funds/reports). PDF SHA-256: `8937b06f160b34dcb9645f4d046dd161955069f3a516b5b1a836ee9450b3aa55`, 887156 bytes.
+
+### wy-state-compliance-fy25
+
+[State of Wyoming FY2025 compliance report, finding 2025-010](https://sao.wyo.gov/wp-content/uploads/2026/04/2025-State-of-Wyoming-Compliance-Report.pdf#page=37). Publication date not visible in retrieved text. Checked: 2026-12-28. Printed pp. 35–36 (PDF pp. 37–38), corrective action plan PDF pp. 98–99. Original 114-page PDF directly downloaded from State Auditor; exact file digest and extracted finding/response text reviewed. PDF SHA-256: `ea91f4ae442c254b98434bcb2064cd5f196c7cd53d4a355c881ac2f89757574a`, 1730619 bytes.
 
 ## Source limits
 
