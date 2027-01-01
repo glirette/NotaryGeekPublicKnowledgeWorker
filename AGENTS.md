@@ -24,7 +24,8 @@ This repo must stay public-safe. Do not rely on private repo context being avail
 - Separate law, agency guidance, private training, platform marketing, AI answers, and Notary Geek explanation.
 - Do not publish private customer data, private prompts, secrets, protected endpoint details, billing/provider tactics, private operations, or business playbooks.
 - Do not turn a public lead, AI answer, Reddit post, or vendor claim into authority by repetition.
-- Keep sensitive allegations out unless public sources support the exact claim and the wording is reviewable.
+- Keep sensitive allegations out unless public sources support the exact claim and the wording is reviewable. An already public, accurately attributed firsthand account is a source for what its author observed; do not represent an unavailable independent replay as counterevidence. No unpublished private records or claims are authorized here.
+- Map decisive public source findings into public HTML, JSON and routing artifacts, not only existing public claims back to sources. Preserve material connections and commentary. Publish supported scope through existing review, privacy and accuracy gates; a separate open research lead or desirable further corroboration is not itself a blocker. Never claim an unperformed check.
 
 ## Repository-First External Research Gate
 
